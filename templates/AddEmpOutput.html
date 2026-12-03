@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Added - BMIT3273 Week 9</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 520px; margin: 40px auto; padding: 20px; background: #f7f9fc; }
+        .card { background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); text-align: center; }
+        h2 { color: #1d8102; }
+        .info { text-align: left; background: #f1f3f5; padding: 12px; border-radius: 6px; margin: 16px 0; }
+        a.btn { display: inline-block; padding: 10px 20px; background: #232f3e; color: #fff; text-decoration: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>Employee Added Successfully!</h2>
+    <div class="info">
+        <p><strong>Employee ID:</strong> {{ emp_id }}</p>
+        <p><strong>Name:</strong> {{ name }}</p>
+        <p><strong>S3 Object Key:</strong> {{ image_key }}</p>
+    </div>
+    <a href="/" class="btn">Back to Form</a>
+</div>
+</body>
+</html>
