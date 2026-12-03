@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Information - BMIT3273 Week 9</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 520px; margin: 40px auto; padding: 20px; background: #f7f9fc; }
+        .card { background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        h2 { margin-top: 0; color: #232f3e; }
+        label { display: block; margin-top: 12px; font-weight: bold; }
+        input[type="text"], input[type="number"], input[type="file"] {
+            width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box;
+        }
+        button {
+            margin-top: 20px; width: 100%; padding: 10px; background: #ff9900;
+            border: none; border-radius: 4px; color: #111; font-weight: bold; cursor: pointer;
+        }
+        button:hover { background: #e88b00; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>Employee Database Entry</h2>
+    <form action="/addemp" method="POST" enctype="multipart/form-data">
+        <label>Employee ID (Numeric):</label>
+        <input type="number" name="emp_id" required>
+
+        <label>First Name:</label>
+        <input type="text" name="first_name" required>
+
+        <label>Last Name:</label>
+        <input type="text" name="last_name" required>
+
+        <label>Primary Skill:</label>
+        <input type="text" name="pri_skill" value="Cloud Computing" required>
+
+        <label>Location:</label>
+        <input type="text" name="location" value="Kuala Lumpur" required>
+
+        <label>Employee Image (.png, .jpg, .jpeg, .gif):</label>
+        <input type="file" name="emp_image_file" accept=".png,.jpg,.jpeg,.gif" required>
+
+        <button type="submit">Add Employee</button>
+    </form>
+</div>
+</body>
+</html>
